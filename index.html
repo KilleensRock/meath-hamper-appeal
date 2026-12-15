@@ -748,7 +748,7 @@ function updatePanel(){
     if(!extra.innerHTML){extra.innerHTML=`<button class="btn ghost" id="replay">↻ Watch the switch-on again</button>`;document.getElementById("replay").onclick=()=>ceremony(true)}
   } else {
     clock.style.display="";
-    msg.innerHTML= left? `Put forward your Club member to flip the switch. Help us hang the last <strong>${left} baubles</strong> before the lights go on!` : `The tree is full! Now we just wait for your Club member to flip the switch ✨`;
+    msg.innerHTML= left? `Put forward someone from your community to flip the switch. Help us hang the last <strong>${left} baubles</strong> before the lights go on!` : `The tree is full! Now we just wait for someone from your community to flip the switch ✨`;
     extra.innerHTML="";
   }
 }
