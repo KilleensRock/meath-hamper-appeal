@@ -332,7 +332,7 @@ body{background:radial-gradient(ellipse 54% 28% at 50% 40%,rgba(189,117,59,.14),
     </div>
   </div>
 
-  <div class="tree-intro"><span class="eyebrow">Our Christmas Tree</span><h2>Every bauble tells a story</h2><p>Choose a place on the tree. Make it shine.</p></div>
+  <div class="tree-intro"><span class="eyebrow">Our Christmas Tree</span><h2>Every bauble tells a story</h2><p>Your face, your avatar, your family, your dog — any photo you like, hung in gold on our tree.</p></div>
     <p id="switchMsg"></p>
     <div id="switchExtra"></div>
   </div>
@@ -567,17 +567,17 @@ function openDonor(k){
 function openDonate(){
   open(`<div class="big" style="width:110px">${bauble(donors.length,{name:"You",photo:""})}</div>
     <h3>Hang your bauble</h3>
-    <p style="margin-top:8px">For €10, your photo and name take their place on our tree for all of Christmas.</p>
+    <p style="margin-top:8px">For €10, <em>your</em> picture hangs on our tree for all of Christmas — a selfie, your avatar, the kids, the dog, your team crest. Whatever makes you smile.</p>
     <div class="steps">
       <div><b>1</b><p>Make your <strong style="color:var(--gold2)">€10</strong> donation using the button below.</p></div>
       <div><b>2</b><p>Add the <strong style="color:var(--gold2)">name</strong> you'd like on your bauble and a short <strong style="color:var(--gold2)">message</strong> when you donate.</p></div>
-      <div><b>3</b><p>Watch your bauble appear — each one is its own colour and shape.</p></div>
+      <div><b>3</b><p>Send us <strong style="color:var(--gold2)">any photo you like</strong> — we frame it in gold and hang it on the tree for everyone to see.</p></div>
     </div>
     <a class="btn" href="${CONFIG.donateUrl}" target="_blank" rel="noopener">✦ Donate €10</a>
     <div class="preview">
-      <h4>See how yours will look</h4>
+      <h4>Try it — see your photo on a bauble</h4>
       <input type="text" id="pvName" placeholder="Your name" maxlength="40">
-      <label class="file">📷 Choose a photo (optional)<input type="file" id="pvFile" accept="image/*"></label>
+      <label class="file">📷 Pick a photo or avatar<input type="file" id="pvFile" accept="image/*"></label>
       <button class="btn ghost" id="pvGo">Preview on the tree</button>
       <div class="small">Preview only — it stays on your device until your donation is confirmed.</div>
     </div>`);
